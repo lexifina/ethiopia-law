@@ -5,6 +5,9 @@ on Human Rights and international instruments adopted by Ethiopia.
 
 Run from the repository root with standard-library Python 3.9 or later:
 
+    python tools/constitution/append.py --part amharic --src DIR [--check|--commit]
+                                       # the Amharic Constitution text, constitution/am/ (see amharic.py)
+
     python tools/constitution/append.py --src DIR            # write the folder
     python tools/constitution/append.py --src DIR --check    # compare the folder in HEAD with the rebuilt text
     python tools/constitution/append.py --src DIR --commit   # write, then commit the folder and this file
@@ -98,6 +101,10 @@ def build(src):
 
 
 def main():
+    if sys.argv[1:3] == ['--part', 'amharic']:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import amharic
+        return amharic.main(sys.argv[3:])
     ap = argparse.ArgumentParser()
     ap.add_argument('--src', required=True)
     ap.add_argument('--check', action='store_true')
