@@ -1,0 +1,2 @@
+# Article 24
+Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.

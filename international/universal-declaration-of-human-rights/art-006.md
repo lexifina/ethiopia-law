@@ -1,0 +1,2 @@
+# Article 6
+Everyone has the right to recognition everywhere as a person before the law.

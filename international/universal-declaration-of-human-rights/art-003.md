@@ -1,0 +1,2 @@
+# Article 3
+Everyone has the right to life, liberty and security of person.
